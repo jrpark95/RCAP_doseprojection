@@ -1,0 +1,24 @@
+
+ !! This run started at : Sun Nov 30 21:40:33 2025
+
+
+ !! Dynamic memory allocation : Simul_Con
+ !! Dynamic memory allocation : RN_Trans
+ !! Dynamic memory allocation : Model_Par
+ !! Reading input cards : RN_Trans
+ !! Reading input cards : Model_Par
+
+ !! Dynamic memory allocation : EmerPhase_Simul
+ !! Reading input cards : EmerPhase_Simul 
+
+ Weather Case Processed : 1
+
+
+ ----------------------------------------------------- 
+ !!  RCAP calculation has been finished successfully.
+ ----------------------------------------------------- 
+
+ !! This run ends at : Sun Nov 30 21:40:33 2025
+
+
+ !! Total clock time of this run : 0 hours 0 minutes 0 seconds
